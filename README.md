@@ -71,9 +71,3 @@ All data is stored locally on the device using SQLite, making the application li
 ### Profile
 - View and edit user profile information
 - Update name and password
-
----
-
-## Screenshots
-
-Screenshots of the application can be found in the `Screenshots` folder.
