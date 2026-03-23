@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <!-- Top Buttons -->
+    <LinearLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btnLoginTab"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:textSize="20sp"
+            android:text="Login"
+            tools:ignore="ButtonStyle,HardcodedText" />
+
+        <Button
+            android:id="@+id/btnSignupTab"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:textSize="20sp"
+            android:text="Signup"
+            tools:ignore="ButtonStyle,HardcodedText,RtlHardcoded" />
+    </LinearLayout>
+
+    <!-- LOGIN BOX -->
+    <LinearLayout
+        android:id="@+id/loginBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="@color/card_background"
+        app:layout_constraintTop_toBottomOf="@id/tabLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp">
+
+        <LinearLayout
+            android:id="@+id/loginBox_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:text="Email Address"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/login_email"
+                android:autofillHints=""
+                android:inputType="textEmailAddress"
+                android:layout_height="wrap_content"
+                android:layout_width="170dp"
+                tools:ignore="HardcodedText,LabelFor" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/loginBox_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:text="Password"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/login_password"
+                android:layout_width="170sp"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                tools:ignore="Autofill,HardcodedText,LabelFor,SpeakableTextPresentCheck" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/checkBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remember me"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:text="Login"
+            android:id="@+id/login_button"
+            android:layout_marginTop="20dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            tools:ignore="HardcodedText" />
+
+    </LinearLayout>
+
+    <!-- SIGNUP BOX -->
+    <LinearLayout
+        android:id="@+id/signupBox"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="@color/card_background"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/tabLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp">
+
+        <LinearLayout
+            android:id="@+id/signupBox_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:text="Email Address"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/signup_email"
+                android:layout_height="50dp"
+                android:layout_width="170dp"
+                android:inputType="textEmailAddress"
+                tools:ignore="Autofill,HardcodedText,LabelFor" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/signupBox_firstname"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:text="First Name"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/signup_firstname"
+                android:inputType="text"
+                android:layout_height="wrap_content"
+                android:layout_width="170sp"
+                tools:ignore="Autofill,HardcodedText,LabelFor" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_signup_lastname"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:text="Last Name"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/signup_lastname"
+                android:layout_height="wrap_content"
+                android:layout_width="170dp"
+                android:inputType="text"
+                tools:ignore="Autofill,HardcodedText, LabelFor"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_signup_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:text="Password"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/signup_password"
+                android:inputType="textPassword"
+                android:layout_height="wrap_content"
+                android:layout_width="170dp"
+                tools:ignore="Autofill,HardcodedText,LabelFor"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_signup_confirm_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:text="Confirm Password"
+                tools:ignore="HardcodedText" />
+
+            <EditText
+                android:id="@+id/signup_confirm_password"
+                android:inputType="textPassword"
+                android:layout_height="60sp"
+                android:layout_width="170dp"
+                tools:ignore="Autofill,HardcodedText,LabelFor" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/signup_button"
+            android:text="Signup"
+            android:layout_marginTop="20dp"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            tools:ignore="HardcodedText" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

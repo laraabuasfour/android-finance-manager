@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/outline_add_home_24"
+            android:title="@string/menu_home" />
+
+        <item
+            android:id="@+id/nav_income"
+            android:icon="@drawable/baseline_attach_money_24"
+            android:title="@string/menu_income" />
+
+        <item
+            android:id="@+id/nav_expenses"
+            android:icon="@drawable/outline_bakery_dining_24"
+            android:title="@string/menu_expenses" />
+
+        <item
+            android:id="@+id/nav_budget_goals"
+            android:icon="@drawable/outline_add_alert_24"
+            android:title="@string/menu_budget_goals" />
+
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/outline_apps_24"
+            android:title="@string/menu_settings" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/baseline_person_24"
+            android:title="@string/menu_profile" />
+
+    </group>
+</menu>
